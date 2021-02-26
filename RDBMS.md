@@ -1,37 +1,37 @@
-# DBMS/RDBMS
+##  DBMS/RDBMS
 
-# DDL, DML, DCL, SQL
+## DDL, DML, DCL, SQL
 
-# Attribute, Tuple
+## Attribute, Tuple
 
-# Keys
+## Keys
 
-# User, Schema, View
+## User, Schema, View
 
-# ACID
+## ACID
 
-# Three Tire Architecture
+## Three Tire Architecture
 
-# Two Tire Architecture
+## Two Tire Architecture
 
-# Transaction, Cursor, Trigger, Procedure, Lock/Dead Lock, Checkpoint
+## Transaction, Cursor, Trigger, Procedure, Lock/Dead Lock, Checkpoint
 
-# Delete/Truncate/Drop
+## Delete/Truncate/Drop
 
-# Normalization
+## Normalization
 
-# De-Normalization
+## De-Normalization
 
-# RAID
+## RAID
 
-# OLAP/OLTP
+## OLAP/OLTP
 
-# Problems In Production
+## Problems In Production
 
-# Query Optimization
+## Query Optimization
 
-# Indexing
+## Indexing
 
-# Partitioning
+## Partitioning
 
-# Sharding
+## Sharding

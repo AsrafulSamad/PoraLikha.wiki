@@ -1,37 +1,39 @@
-###  DBMS/RDBMS
+## Topics
 
-### DDL, DML, DCL, SQL
+1. ###  DBMS/RDBMS
 
-### Attribute, Tuple
+1. ### DDL, DML, DCL, SQL
 
-### Keys
+1. ### Attribute, Tuple
 
-### User, Schema, View
+1. ### Keys
 
-### ACID
+1. ### User, Schema, View
 
-### Three Tire Architecture
+1. ### ACID
 
-### Two Tire Architecture
+1. ### Three Tire Architecture
 
-### Transaction, Cursor, Trigger, Procedure, Lock/Dead Lock, Checkpoint
+1. ### Two Tire Architecture
 
-### Delete/Truncate/Drop
+1. ### Transaction, Cursor, Trigger, Procedure, Lock/Dead Lock, Checkpoint
 
-### Normalization
+1. ### Delete/Truncate/Drop
 
-### De-Normalization
+1. ### Normalization
 
-### RAID
+1. ### De-Normalization
 
-### OLAP/OLTP
+1. ### RAID
 
-### Problems In Production
+1. ### OLAP/OLTP
 
-### Query Optimization
+1. ### Problems In Production
 
-### Indexing
+1. ### Query Optimization
 
-### Partitioning
+1. ### Indexing
 
-### Sharding
+1. ### Partitioning
+
+1. ### Sharding

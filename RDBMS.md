@@ -59,7 +59,33 @@ _DBMS - Three Level Architecture:_
   * TCL
      > Transaction Control Language (COMMIT, ROLLBACK)
 
- 
+  * ER Diagram:
+     1. Entity 
+     1. Attribute
+        1. Key attribute
+        1. Composite attribute
+        1. Multivalued attribute
+        1. Derived attribute
+     1. Relationship
+        1. One to One
+        1. One to Many
+        1. Many to One
+        1. Many to Many
+
+   * Constraints:
+      1.  NOT NULL
+      1.  UNIQUE
+      1.  DEFAULT
+      1.  CHECK
+      1.  Key Constraints – PRIMARY KEY, FOREIGN KEY
+      1.  Domain constraints
+      1.  Mapping constraints
+   
+   * Cardinality:
+      1. In Context of Data Models ->  Relationship(One to One, One to Many, Many to One, Many to Many)
+      1. In Context of Query Optimization
+         > In terms of query, the cardinality refers to the uniqueness of a column in a table. The column with all unique values would be having the high cardinality and the column with all duplicate values would be having the low cardinality. These cardinality scores helps in query optimization.
+
 ***
 
 ### User, Schema, View

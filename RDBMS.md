@@ -92,10 +92,6 @@ _DBMS - Three Level Architecture:_
 
 ### ACID
 
-### Three Tire Architecture
-
-### Two Tire Architecture
-
 ### Transaction, Cursor, Trigger, Procedure, Lock/Dead Lock, Checkpoint
 
 ### Delete/Truncate/Drop

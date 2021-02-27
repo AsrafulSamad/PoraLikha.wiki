@@ -1,6 +1,27 @@
 
 ###  DBMS/RDBMS:
    RDBMS refers to Relational Database Management System.
+
+***
+
+###  DBMS Architecture:
+1. Single Tier Architecture: 
+   > Local database system. Doesn’t require a network connection to perform.
+1. Two Tier Architecture: 
+   > Client(User & DB App) -> Network Connection -> Server(Database System)
+1. Three Tier Architecture: 
+   > Client(User & DB App) -> Network Connection -> Server(Server App --> Database System)
+
+_DBMS - Three Level Architecture:_
+1. External or View level 
+   > Records can be described as blocks of storage (bytes, gigabytes, terabytes etc.) in memory.
+1. Conceptual or Logical level  
+   > Records can be described as fields and attributes along with their data types, their relationship among each other can be logically implemented.
+1. Internal or Physical level 
+   > User just interact with system with the help of GUI.
+
+***
+
 ###  RDBMS Concepts:
  * Table
  * Record or Tuple
@@ -18,6 +39,8 @@
      >       **Note:**
      >         Super Key (Super Set)  -> Candidate Key (Sub Set) -> Primary Key (One is Chosen from Candidate Key) 
      >         Super Key Set - Candidate Key Set => Alternate Key
+
+***
 
 ### DDL, DML, DCL, SQL:
 

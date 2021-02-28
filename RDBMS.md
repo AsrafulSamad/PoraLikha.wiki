@@ -85,6 +85,18 @@ _DBMS - Three Level Architecture:_
       1. In Context of Data Models ->  Relationship(One to One, One to Many, Many to One, Many to Many)
       1. In Context of Query Optimization
          > In terms of query, the cardinality refers to the uniqueness of a column in a table. The column with all unique values would be having the high cardinality and the column with all duplicate values would be having the low cardinality. These cardinality scores helps in query optimization.
+   
+   * Normalization: To eliminate Update, Insert and Delete anomaly Normalization has come into play.  
+      1. First normal form (1NF): 
+         > As per the rule of first normal form, an attribute (column) of a table cannot hold multiple values. It should hold only atomic values.
+      1. Second normal form (2NF):
+         >  1. Table is in 1NF (First normal form)
+         >  1. No non-prime attribute is dependent on the proper subset of any candidate key of table. An attribute that is not part of any candidate key is known as non-prime attribute. To make the table complies with 2NF we can break it in two tables.
+      1. Third Normal form (3NF):
+         >  1. Table must be in 2NF
+         >  1. Transitive functional dependency of non-prime attribute on any super key should be removed.  A -> B && B -> C
+      1. Boyce Codd normal form (BCNF): 
+         > A table complies with BCNF if it is in 3NF and for every functional dependency X->Y, X should be the super key of the table.
 
 ***
 
@@ -95,8 +107,6 @@ _DBMS - Three Level Architecture:_
 ### Transaction, Cursor, Trigger, Procedure, Lock/Dead Lock, Checkpoint
 
 ### Delete/Truncate/Drop
-
-### Normalization
 
 ### De-Normalization
 

@@ -1,4 +1,4 @@
-## AGILE 12 PRINCIPLES:
+## AGILE 12 PRINCIPLES
 
 1. Customer satisfaction through early and continuous software delivery.
 1. Accommodate changing requirement throughout the development.
@@ -12,3 +12,14 @@
 1. Simplicity.
 1. Self-organizing teams encourage great architectures, requirements and design.
 1. Regular reflections on how to become more effective.
+
+
+## Waterfall Model
+
+1. Requirements
+1. Design
+1. Implementation
+1. Verification
+1. Deployment
+1. Maintenance
+

@@ -124,4 +124,14 @@ _DBMS - Three Level Architecture:_
 
 ### Sharding
 
+### Tips
+1. Use index to improve performance of slow query
+1. Use B-Treee index when there is less or no duplicate values  in column (high cardinality).
+1. Use bitmap index when there are lots of duplicate value in column (low cardinality)
+1. Must index foreign key if there can be concurrent DML operation (if not indexed can cause deadlock!!!)
+1. Never use bitmap index in a table where concurrent DML is possible (if index exist can cause deadlock!!!)
+1. Bitmap index main used in data warehouse/reporting DB
+1. Good practices to add index in own tablespace rather global tablespace
+
+
 ***

@@ -1,6 +1,6 @@
 ## Filebeat
 ### Steps
-1. Download and install filebeat-6.4.2-x86_64.rpm (In each VM where runs spring boot applications. Core(nagad-app1-6), Web(nagad-web1-3), Clearing(nagad-clr1-4), DMZ(nagad-ussd1-3) )
+1. Download and install filebeat-6.4.2-x86_64.rpm (In each VM where runs spring boot applications. Core(mfs-app1-6), Web(mfs-web1-3), Clearing(mfs-clr1-4), DMZ(mfs-ussd1-3) )
 1. Change the configuration file(filebeat.yml) accordingly
 ```shell
 #=========================== Filebeat inputs =============================
@@ -39,7 +39,7 @@ output.logstash:
 ## Logstash
 
 ### Steps
-1. Download and install logstash-6.4.2.rpm in operation (nagad-ops1) server
+1. Download and install logstash-6.4.2.rpm in operation (mfs-ops1) server
 1. Open port 5044 to get access from Core, Web, Clering and DMZ. 
 1. Check '/etc/logstash/pipelines.yml' file.
 
@@ -152,6 +152,3 @@ elasticsearch.url: "http://localhost:9200"
 logging.dest: /var/log/kibana/kibana-app-log.log
 ```
 3. Open port 5601 to access kibana
-
-
-

@@ -82,7 +82,8 @@ _DBMS - Three Level Architecture:_
       1.  Mapping constraints
    
    * Cardinality:
-      1. In Context of Data Models ->  Relationship(One to One, One to Many, Many to One, Many to Many)
+      1. In Context of Data Models 
+         >  Relationship(One to One, One to Many, Many to One, Many to Many)
       1. In Context of Query Optimization
          > In terms of query, the cardinality refers to the uniqueness of a column in a table. The column with all unique values would be having the high cardinality and the column with all duplicate values would be having the low cardinality. These cardinality scores helps in query optimization.
    
@@ -98,11 +99,19 @@ _DBMS - Three Level Architecture:_
       1. Boyce Codd normal form (BCNF): 
          > A table complies with BCNF if it is in 3NF and for every functional dependency X->Y, X should be the super key of the table.
 
+   * ACID:
+      1. Atomicity
+         > Transaction must be complete not partial.  
+      1. Consistency 
+         > While modifying one row by one transaction another transaction can not modify it.
+      1. Isolation   
+         > For every pair of transactions, one transaction should start execution only when the other finished execution.
+      1. Durability  
+         > Once a transaction completes successfully, the changes it has made into the database should be permanent even if there is a system failure.
+
 ***
 
 ### User, Schema, View
-
-### ACID
 
 ### Transaction, Cursor, Trigger, Procedure, Lock/Dead Lock, Checkpoint
 

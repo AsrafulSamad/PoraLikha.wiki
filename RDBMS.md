@@ -111,6 +111,74 @@ _DBMS - Three Level Architecture:_
 
 ***
 
+### Indexing
+When index is created on a column of a table, it actually creates a lookup table with column and a pointer to the memory address where a row with this column is actually stored.
+
+> Ref: https://www.geeksforgeeks.org/indexing-in-databases-set-1/
+
+1. B-Tree Index:
+    1. Balanced Tree
+    1. Nodes store value and RowId
+    1. Logarithmic Scalability
+
+1. Execution Plan:
+     > Steps database need to perform to execute a query.
+     > Sample: EXPLAIN 
+     >           SELECT *
+     >     	FROM users where id = 1;
+1. Notes:
+    1. Using function in where clause does not use index.
+    1. Remove function.
+    1. Force index  Can be used but not good.
+    1. Column order matters.
+    1. Inequality Operators.
+
+1. Access Types:
+    1. CONST/EQ_REF -> Super fast 
+    1. REF/RANGE -> index range scan
+    1. INDEX -> Full Index Scan
+    1. ALL -> Full table Scan
+
+1. Other Terms:
+    1. Access Time: It refers to the time needed to find particular data element or set of elements.
+    1. Insertion Time: It refers to the time taken to find the appropriate space and insert a new data.
+    1. Deletion Time: Time taken to find an item and delete it as well as update the index structure.
+    1. Space Overhead: It refers to the additional space required by the index.
+
+1. Index & Hard Disk:
+   >  `Track & Sector => Block (512 Bytes In General)`
+
+   >  `Employee Table:`
+
+   > `5 Columns`
+   > `100 Rows`
+   > `128 Bytes per row.`
+   > `Number of blocks = 512/128 = 4 rows per block`
+   > `For 100 records = 100/4 = 25 Blocks`
+
+   > `Number of blocks for index = 4 (512/10 = 32, 100/32 =3.2) -> Dense Index`
+   > `Multilevel Index -> Sparse Index`
+
+1. Organization mechanisms of Indexing
+   1. Sequential File Organization or Ordered Index File
+      1. Dense Index
+      1. Sparse Index
+   1. Hash File organization
+
+1. Methods of indexing
+   1. Clustered Indexing
+   1. Non-Clustered or Secondary Indexing
+   1. Multilevel Indexing
+
+1. Tips
+   1. Use index to improve performance of slow query
+   1. Use B-Treee index when there is less or no duplicate values  in column (high cardinality).
+   1. Use bitmap index when there are lots of duplicate value in column (low cardinality)
+   1. Must index foreign key if there can be concurrent DML operation (if not indexed can cause deadlock!!!)
+   1. Never use bitmap index in a table where concurrent DML is possible (if index exist can cause deadlock!!!)
+   1. Bitmap index main used in data warehouse/reporting DB
+   1. Good practices to add index in own tablespace rather global tablespace
+
 ### User, Schema, View
 
 ### Transaction, Cursor, Trigger, Procedure, Lock/Dead Lock, Checkpoint
@@ -127,20 +195,8 @@ _DBMS - Three Level Architecture:_
 
 ### Query Optimization
 
-### Indexing
-
 ### Partitioning
 
 ### Sharding
-
-### Tips
-1. Use index to improve performance of slow query
-1. Use B-Treee index when there is less or no duplicate values  in column (high cardinality).
-1. Use bitmap index when there are lots of duplicate value in column (low cardinality)
-1. Must index foreign key if there can be concurrent DML operation (if not indexed can cause deadlock!!!)
-1. Never use bitmap index in a table where concurrent DML is possible (if index exist can cause deadlock!!!)
-1. Bitmap index main used in data warehouse/reporting DB
-1. Good practices to add index in own tablespace rather global tablespace
-
 
 ***

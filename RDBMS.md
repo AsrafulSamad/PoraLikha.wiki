@@ -179,24 +179,64 @@ When index is created on a column of a table, it actually creates a lookup table
    1. Bitmap index main used in data warehouse/reporting DB
    1. Good practices to add index in own tablespace rather global tablespace
 
-### User, Schema, View
+***
+### Procedure:
+Stored Procedures are created to perform one or more DML operations on Database. It is nothing but the group of SQL statements that accepts some input in the form of parameters and performs some task and may or may not returns a value.
 
-### Transaction, Cursor, Trigger, Procedure, Lock/Dead Lock, Checkpoint
+### Cursor:
+A cursor can be viewed as a pointer to one row in a set of rows. The cursor can only reference one row at a time, but can move to other rows of the result set as needed. In SQL procedures, a cursor makes it possible to define a result set (a set of data rows) and perform complex logic on a row by row basis.
 
-### Delete/Truncate/Drop
+### Trigger:
+A trigger is a stored procedure in database which automatically invokes whenever a special event in the database occurs. For example, a trigger can be invoked when a row is inserted into a specified table or when certain table columns are being updated.
 
-### De-Normalization
+### Dead Lock:
+In a database, a deadlock is an unwanted situation in which two or more transactions are waiting indefinitely for one another to give up locks.
 
-### RAID
+### Checkpoint:
+The checkpoint is used to declare a point before which the DBMS was in the consistent state, and all transactions were committed. During transaction execution, such checkpoints are traced. After execution, transaction log files will be created. Upon reaching the savepoint/checkpoint, the log file is destroyed by saving its update to the database. Then a new log is created with upcoming execution operations of the transaction and it will be updated until the next checkpoint and the process continues. A checkpoint is a feature that adds a value of C in ACID-compliant to RDBMS. A checkpoint is used for recovery if there is an unexpected shutdown in the database.
 
-### OLAP/OLTP
+### Delete/Truncate/Drop:
+   1. Delete -> It is used to delete the one or more tuples of a table.
+   1. Drop -> It is used to drop the whole table.
+   1. Truncate ->  It is used to delete all the rows of a relation (table) in one go.
+
+### De-Normalization:
+Denormalization is a database optimization technique in which we add redundant data to one or more tables. This can help us avoid costly joins in a relational database. Note that denormalization does not mean not doing normalization. It is an optimization technique that is applied after doing normalization.
+
+### View:
+A View is a virtual relation that acts as an actual relation. It is not a part of logical relational model of the database system. Tuples of the view are not stored in the database system and tuples of the view are generated every time the view is accessed. Query expression of the view is stored in the databases system.
+
+### Materialized Views:
+When the results of a view expression are stored in a database system, they are called materialized views. SQL does not provides any standard way of defining materialized view, however some database management system provides custom extensions to use materialized views.
+
+### RAID(Redundant Arrays of Independent Disks):
+RAID or Redundant Array of Independent Disks, is a technology to connect multiple secondary storage devices and use them as a single storage media.
+   1. RAID 0: In this level, a striped array of disks is implemented. The data is broken down into blocks and the blocks are distributed among disks. Each disk receives a block of data to write/read in parallel. It enhances the speed and performance of the storage device. There is no parity and backup in Level 0.
+   1. RAID 1: uses mirroring techniques. When data is sent to a RAID controller, it sends a copy of data to all the disks in the array. RAID level 1 is also called mirroring and provides 100% redundancy in case of a failure.
+   1. RAID 2: records Error Correction Code using Hamming distance for its data, striped on different disks. Like level 0, each data bit in a word is recorded on a separate disk and ECC codes of the data words are stored on a different set disks. Due to its complex structure and high cost, RAID 2 is not commercially available.
+   1. RAID 3: stripes the data onto multiple disks. The parity bit generated for data word is stored on a different disk. This technique makes it to overcome single disk failures.
+   1. RAID 4: In this level, an entire block of data is written onto data disks and then the parity is generated and stored on a different disk. Note that level 3 uses byte-level striping, whereas level 4 uses block-level striping. Both level 3 and level 4 require at least three disks to implement RAID.
+   1. RAID 5: RAID 5 writes whole data blocks onto different disks, but the parity bits generated for data block stripe are distributed among all the data disks rather than storing them on a different dedicated disk.
+   1. RAID 6: RAID 6 is an extension of level 5. In this level, two independent parities are generated and stored in distributed fashion among multiple disks. Two parities provide additional fault tolerance. This level requires at least four disk drives to implement RAID.
+
+### OLAP(Online Analytical Processing):
+Any type of Data warehouse system is an OLAP system. Uses of OLAP are as follows:
+   1. Spotify analyzed songs by users to come up with the personalized homepage of their songs and playlist.
+   1. Netflix movie recommendation system.
+
+### OLTP(Online transaction processing ):
+Online transaction processing provides transaction-oriented applications in a 3-tier architecture. OLTP administers day to day transaction of an organization.
+
+### Partitioning:
+
+### Sharding
 
 ### Problems In Production
 
 ### Query Optimization
 
-### Partitioning
 
-### Sharding
+
+
 
 ***

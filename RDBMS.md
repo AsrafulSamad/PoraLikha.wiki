@@ -98,6 +98,7 @@ _DBMS - Three Level Architecture:_
          >  1. Transitive functional dependency of non-prime attribute on any super key should be removed.  A -> B && B -> C
       1. Boyce Codd normal form (BCNF): 
          > A table complies with BCNF if it is in 3NF and for every functional dependency X->Y, X should be the super key of the table.
+   * De-Normalization: Denormalization is a database optimization technique in which we add redundant data to one or more tables. This can help us avoid costly joins in a relational database. Note that denormalization does not mean not doing normalization. It is an optimization technique that is applied after doing normalization.
 
    * ACID:
       1. Atomicity
@@ -108,6 +109,18 @@ _DBMS - Three Level Architecture:_
          > For every pair of transactions, one transaction should start execution only when the other finished execution.
       1. Durability  
          > Once a transaction completes successfully, the changes it has made into the database should be permanent even if there is a system failure.
+
+
+   * Delete/Truncate/Drop:
+      1. Delete -> It is used to delete the one or more tuples of a table.
+      1. Drop -> It is used to drop the whole table.
+      1. Truncate ->  It is used to delete all the rows of a relation (table) in one go.
+
+   * View:
+       > A View is a virtual relation that acts as an actual relation. It is not a part of logical relational model of the database system. Tuples of the view are not stored in the database system and tuples of the view are generated every time the view is accessed. Query expression of the view is stored in the databases system.
+
+   * Materialized Views:
+       > When the results of a view expression are stored in a database system, they are called materialized views. SQL does not provides any standard way of defining materialized view, however some database management system provides custom extensions to use materialized views.
 
 ***
 
@@ -196,20 +209,6 @@ In a database, a deadlock is an unwanted situation in which two or more transact
 ### Checkpoint:
 The checkpoint is used to declare a point before which the DBMS was in the consistent state, and all transactions were committed. During transaction execution, such checkpoints are traced. After execution, transaction log files will be created. Upon reaching the savepoint/checkpoint, the log file is destroyed by saving its update to the database. Then a new log is created with upcoming execution operations of the transaction and it will be updated until the next checkpoint and the process continues. A checkpoint is a feature that adds a value of C in ACID-compliant to RDBMS. A checkpoint is used for recovery if there is an unexpected shutdown in the database.
 
-### Delete/Truncate/Drop:
-   1. Delete -> It is used to delete the one or more tuples of a table.
-   1. Drop -> It is used to drop the whole table.
-   1. Truncate ->  It is used to delete all the rows of a relation (table) in one go.
-
-### De-Normalization:
-Denormalization is a database optimization technique in which we add redundant data to one or more tables. This can help us avoid costly joins in a relational database. Note that denormalization does not mean not doing normalization. It is an optimization technique that is applied after doing normalization.
-
-### View:
-A View is a virtual relation that acts as an actual relation. It is not a part of logical relational model of the database system. Tuples of the view are not stored in the database system and tuples of the view are generated every time the view is accessed. Query expression of the view is stored in the databases system.
-
-### Materialized Views:
-When the results of a view expression are stored in a database system, they are called materialized views. SQL does not provides any standard way of defining materialized view, however some database management system provides custom extensions to use materialized views.
-
 ***
 
 ### RAID(Redundant Arrays of Independent Disks):
@@ -251,16 +250,49 @@ Three approaches:
 1. List
 
 ### Sharding
+Before sharding one should consider followings.
+   1. Indexing 
+   1. Partitioning
+   1. Vertical scaling (faster processor, more RAM, faster disk etc.)
+   1. Replication (CQRS)
+   1. Caching
+
+When all of the above fail, one should use sharding as the last resort. Sharding enables horizontal scaling.
+
+ * A single logical dataset is split into multiple databases that are then distributed across multiple machines.
+ * Sharding adopts a shared-nothing architecture.
+ * Different kinds of sharding:
+    * Key-Based
+    * Range-Based
+    * Dictionary-Based
+    * Hierarchical
+    * Entity Groups
+
+Ref: https://devopedia.org/database-sharding
 
 ***
+
+### Database Compression:
+Database compression is a set of techniques that reorganizes database content to save on physical storage space and improve performance speeds.
+Compression can be achieved in two primary ways:
+  1. Lossless
+  1. Lossy
+Among lossless techniques, all compressed data is stored in binary.
+  1. Run-Length Encoding
+  1. Prefix encoding
+  1. Dictionary compression 
+
+Ref: https://devopedia.org/database-compression
+
+### Databases, tablespaces, and datafiles:
+In Oracle, Databases, tablespaces, and datafiles are closely related, but they have important differences:
+  1. An Oracle database consists of one or more logical storage units called tablespaces, which collectively store all of the database's data.
+  1. Each tablespace in an Oracle database consists of one or more files called datafiles, which are physical structures that conform to the operating system in which Oracle is running.
+  1. A database's data is collectively stored in the datafiles that constitute each tablespace of the database. For example, the simplest Oracle database would have one tablespace and one datafile. Another database can have three tablespaces, each consisting of two datafiles (for a total of six datafiles).
 
 ### Problems In Production
 
 ### Query Optimization
-
-### Table Space
-
-
 
 
 ***

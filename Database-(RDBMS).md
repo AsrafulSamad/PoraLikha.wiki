@@ -284,6 +284,8 @@ Among lossless techniques, all compressed data is stored in binary.
 
 Ref: https://devopedia.org/database-compression
 
+***
+
 ### Databases, tablespaces, and datafiles:
 In Oracle, Databases, tablespaces, and datafiles are closely related, but they have important differences:
   1. An Oracle database consists of one or more logical storage units called tablespaces, which collectively store all of the database's data.

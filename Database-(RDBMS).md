@@ -159,18 +159,18 @@ When index is created on a column of a table, it actually creates a lookup table
     1. Space Overhead: It refers to the additional space required by the index.
 
 1. Index & Hard Disk:
-   >  `Track & Sector => Block (512 Bytes In General)`
 
-   >  `Employee Table:`
+     Track & Sector => Block (512 Bytes In General)
 
-   > `5 Columns`
-   > `100 Rows`
-   > `128 Bytes per row.`
-   > `Number of blocks = 512/128 = 4 rows per block`
-   > `For 100 records = 100/4 = 25 Blocks`
+     Employee Table Example:
 
-   > `Number of blocks for index = 4 (512/10 = 32, 100/32 =3.2) -> Dense Index`
-   > `Multilevel Index -> Sparse Index`
+          5 Columns
+          100 Rows
+          128 Bytes per row.
+          Number of blocks = 512/128 = 4 rows per block
+          For 100 records = 100/4 = 25 Blocks
+          Number of blocks for index = 4 (512/10 = 32, 100/32 =3.2) -> Dense Index
+          Multilevel Index -> Sparse Index
 
 1. Organization mechanisms of Indexing
    1. Sequential File Organization or Ordered Index File
@@ -313,5 +313,17 @@ Ref:
      https://www.infoworld.com/article/3452894/how-to-choose-the-right-database-for-your-application.html
      https://github.com/dwyl/how-to-choose-a-database
 
+***
+
+### Database Migration:
+
+     Database migration is the process of migrating data from one or more source databases to one or more target databases by using a database migration service. 
+     When a migration is finished, the dataset in the source databases resides fully, though possibly restructured, in the target databases. 
+     Clients that accessed the source databases are then switched over to the target databases, and the source databases are turned down.
+
+Ref:
+
+     https://cloud.google.com/solutions/database-migration-concepts-principles-part-1#:~:text=Database%20migration%20is%20the%20process,restructured%2C%20in%20the%20target%20databases.
+     https://aws.amazon.com/blogs/database/database-migration-what-do-you-need-to-know-before-you-start/
 
 ***

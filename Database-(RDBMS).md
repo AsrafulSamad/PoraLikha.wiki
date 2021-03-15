@@ -290,6 +290,8 @@ In Oracle, Databases, tablespaces, and datafiles are closely related, but they h
   1. Each tablespace in an Oracle database consists of one or more files called datafiles, which are physical structures that conform to the operating system in which Oracle is running.
   1. A database's data is collectively stored in the datafiles that constitute each tablespace of the database. For example, the simplest Oracle database would have one tablespace and one datafile. Another database can have three tablespaces, each consisting of two datafiles (for a total of six datafiles).
 
+***
+
 ### How to choose the right database
 These are the most important questions to ask when you are picking a database:
 

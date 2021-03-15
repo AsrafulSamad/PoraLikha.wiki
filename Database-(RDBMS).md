@@ -322,8 +322,7 @@ Ref:
      Clients that accessed the source databases are then switched over to the target databases, and the source databases are turned down.
 
 Ref:
-
-     https://cloud.google.com/solutions/database-migration-concepts-principles-part-1#:~:text=Database%20migration%20is%20the%20process,restructured%2C%20in%20the%20target%20databases.
-     https://aws.amazon.com/blogs/database/database-migration-what-do-you-need-to-know-before-you-start/
+1. https://cloud.google.com/solutions/database-migration-concepts-principles-part-1#:~:text=Database%20migration%20is%20the%20process,restructured%2C%20in%20the%20target%20databases.
+1. https://aws.amazon.com/blogs/database/database-migration-what-do-you-need-to-know-before-you-start/
 
 ***

@@ -180,6 +180,7 @@ When index is created on a column of a table, it actually creates a lookup table
    1. Good practices to add index in own tablespace rather global tablespace
 
 ***
+
 ### Procedure:
 Stored Procedures are created to perform one or more DML operations on Database. It is nothing but the group of SQL statements that accepts some input in the form of parameters and performs some task and may or may not returns a value.
 
@@ -209,6 +210,8 @@ A View is a virtual relation that acts as an actual relation. It is not a part o
 ### Materialized Views:
 When the results of a view expression are stored in a database system, they are called materialized views. SQL does not provides any standard way of defining materialized view, however some database management system provides custom extensions to use materialized views.
 
+***
+
 ### RAID(Redundant Arrays of Independent Disks):
 RAID or Redundant Array of Independent Disks, is a technology to connect multiple secondary storage devices and use them as a single storage media.
    1. RAID 0: In this level, a striped array of disks is implemented. The data is broken down into blocks and the blocks are distributed among disks. Each disk receives a block of data to write/read in parallel. It enhances the speed and performance of the storage device. There is no parity and backup in Level 0.
@@ -219,6 +222,9 @@ RAID or Redundant Array of Independent Disks, is a technology to connect multipl
    1. RAID 5: RAID 5 writes whole data blocks onto different disks, but the parity bits generated for data block stripe are distributed among all the data disks rather than storing them on a different dedicated disk.
    1. RAID 6: RAID 6 is an extension of level 5. In this level, two independent parities are generated and stored in distributed fashion among multiple disks. Two parities provide additional fault tolerance. This level requires at least four disk drives to implement RAID.
 
+
+***
+
 ### OLAP(Online Analytical Processing):
 Any type of Data warehouse system is an OLAP system. Uses of OLAP are as follows:
    1. Spotify analyzed songs by users to come up with the personalized homepage of their songs and playlist.
@@ -227,14 +233,32 @@ Any type of Data warehouse system is an OLAP system. Uses of OLAP are as follows
 ### OLTP(Online transaction processing ):
 Online transaction processing provides transaction-oriented applications in a 3-tier architecture. OLTP administers day to day transaction of an organization.
 
-### Partitioning:
+***
+
+
+### DB Partitioning:
+Kinds of Partitioning :
+1. Horizontal Partitioning -> By Row
+1. Vertical Partitioning -> By Column
+
+Other kinds of Partitioning:
+1. Single-level Partitioning
+1. Composite Partitioning
+
+Three approaches:
+1. Hash
+1. Range
+1. List
 
 ### Sharding
+
+***
 
 ### Problems In Production
 
 ### Query Optimization
 
+### Table Space
 
 
 

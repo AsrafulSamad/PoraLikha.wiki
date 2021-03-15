@@ -292,6 +292,7 @@ In Oracle, Databases, tablespaces, and datafiles are closely related, but they h
 
 ### How to choose the right database
 These are the most important questions to ask when you are picking a database:
+
     * How much data do you expect to store when the application is mature?
     * How many users do you expect to handle simultaneously at peak load?
     * What availability, scalability, latency, throughput, and data consistency does your application need?
@@ -306,8 +307,9 @@ These are the most important questions to ask when you are picking a database:
     * Are there legal restrictions on your data storage?
 
 Ref: 
-https://www.infoworld.com/article/3452894/how-to-choose-the-right-database-for-your-application.html
-https://github.com/dwyl/how-to-choose-a-database
+
+     https://www.infoworld.com/article/3452894/how-to-choose-the-right-database-for-your-application.html
+     https://github.com/dwyl/how-to-choose-a-database
 
 
 ***

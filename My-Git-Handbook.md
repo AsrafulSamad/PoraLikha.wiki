@@ -106,3 +106,11 @@ $ cat .gitignore
 /foo/*
 !/foo/bar
 ```
+
+
+### References:
+
+1. https://ndpsoftware.com/git-cheatsheet.html#loc=stash;
+1. https://www.atlassian.com/git/tutorials/atlassian-git-cheatsheet
+1. https://education.github.com/git-cheat-sheet-education.pdf
+1. https://about.gitlab.com/images/press/git-cheat-sheet.pdf
